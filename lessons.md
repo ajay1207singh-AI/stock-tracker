@@ -6,13 +6,13 @@ Confidence depends on how many calls in the group have matured past 30 days: Ver
 
 | Lesson | Holds? | Confidence | Matured / n | First seen |
 |---|---|---|---|---|
-| Avoided YouTuber daily-video tips: 40/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
+| Avoided YouTuber daily-video tips: 39/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
 | Buys: 14/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
 | Avoided penny stocks (< ₹100): 17/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
+| Avoided high-P/E (>80x) names: 8/18 fell or lagged the index | no | High | 18 / 18 | 2026-10-19 |
 | Avoided loss-making names (no P/E): 14/18 fell or lagged the index | yes | High | 18 / 18 | 2026-10-19 |
-| Avoided high-P/E (>80x) names: 8/17 fell or lagged the index | no | High | 17 / 17 | 2026-10-19 |
 | Avoided semiconductor-theme names: 12/17 fell or lagged the index | yes | High | 17 / 17 | 2026-10-19 |
-| Watchlist: 5/10 have fallen since the call | no | Medium | 10 / 10 | 2026-10-19 |
+| Watchlist: 6/10 have fallen since the call | yes | Medium | 10 / 10 | 2026-10-19 |
 | Avoided large caps (≥ ₹1 lakh Cr): 5/5 fell or lagged the index | yes | Medium | 5 / 5 | 2026-10-21 |
 | Avoided SME / illiquid names: 3/4 fell or lagged the index | yes | Low | 4 / 4 | 2026-10-21 |
 
@@ -139,6 +139,7 @@ Confidence depends on how many calls in the group have matured past 30 days: Ver
 - 2026-12-01: **avoid:high-P/E (>80x) names** – was “Avoided high-P/E (>80x) names: 8/15 fell or lagged the index (pattern held)”, now “Avoided high-P/E (>80x) names: 9/18 fell or lagged the index (pattern does not hold)” (confidence High)
 - 2026-12-02: **watch:waiting** – was “Watchlist: 5/10 have fallen since the call (pattern did not hold)”, now “Watchlist: 6/10 have fallen since the call (pattern holds)” (confidence Medium)
 - 2026-12-03: **watch:waiting** – was “Watchlist: 6/10 have fallen since the call (pattern held)”, now “Watchlist: 5/10 have fallen since the call (pattern does not hold)” (confidence Medium)
+- 2026-12-03: **watch:waiting** – was “Watchlist: 5/10 have fallen since the call (pattern did not hold)”, now “Watchlist: 6/10 have fallen since the call (pattern holds)” (confidence Medium)
 
 ## Analyst notes (dated, carried forward)
 
