@@ -6,7 +6,7 @@ Confidence depends on how many calls in the group have matured past 30 days: Ver
 
 | Lesson | Holds? | Confidence | Matured / n | First seen |
 |---|---|---|---|---|
-| Avoided YouTuber daily-video tips: 40/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
+| Avoided YouTuber daily-video tips: 41/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
 | Buys: 16/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
 | Avoided penny stocks (< ₹100): 18/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
 | Avoided high-P/E (>80x) names: 8/20 fell or lagged the index | no | High | 20 / 20 | 2026-10-19 |
