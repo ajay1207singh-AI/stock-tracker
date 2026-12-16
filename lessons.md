@@ -1,15 +1,15 @@
 # Lessons – stock tracker scorecard
 
-_Last revised 2026-12-15. This is a rules-based scorecard, not a prediction model. A lesson only means the calls so far behaved this way._
+_Last revised 2026-12-16. This is a rules-based scorecard, not a prediction model. A lesson only means the calls so far behaved this way._
 
 Confidence depends on how many calls in the group have matured past 30 days: Very low (0), Low (1–4), Medium (5–14), High (15+).
 
 | Lesson | Holds? | Confidence | Matured / n | First seen |
 |---|---|---|---|---|
-| Avoided YouTuber daily-video tips: 39/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
-| Buys: 15/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
-| Avoided penny stocks (< ₹100): 19/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
-| Avoided high-P/E (>80x) names: 8/20 fell or lagged the index | no | High | 20 / 20 | 2026-10-19 |
+| Avoided YouTuber daily-video tips: 40/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
+| Buys: 16/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
+| Avoided penny stocks (< ₹100): 20/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
+| Avoided high-P/E (>80x) names: 9/19 fell or lagged the index | no | High | 19 / 19 | 2026-10-19 |
 | Avoided loss-making names (no P/E): 14/18 fell or lagged the index | yes | High | 18 / 18 | 2026-10-19 |
 | Avoided semiconductor-theme names: 11/17 fell or lagged the index | yes | High | 17 / 17 | 2026-10-19 |
 | Watchlist: 6/10 have fallen since the call | yes | Medium | 10 / 10 | 2026-10-19 |
