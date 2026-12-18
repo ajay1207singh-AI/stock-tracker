@@ -1,14 +1,14 @@
 # Lessons – stock tracker scorecard
 
-_Last revised 2026-12-17. This is a rules-based scorecard, not a prediction model. A lesson only means the calls so far behaved this way._
+_Last revised 2026-12-18. This is a rules-based scorecard, not a prediction model. A lesson only means the calls so far behaved this way._
 
 Confidence depends on how many calls in the group have matured past 30 days: Very low (0), Low (1–4), Medium (5–14), High (15+).
 
 | Lesson | Holds? | Confidence | Matured / n | First seen |
 |---|---|---|---|---|
 | Avoided YouTuber daily-video tips: 40/63 fell or lagged the index | yes | High | 63 / 63 | 2026-10-19 |
-| Buys: 17/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
-| Avoided penny stocks (< ₹100): 19/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
+| Buys: 18/46 are beating their index | no | High | 46 / 46 | 2026-10-19 |
+| Avoided penny stocks (< ₹100): 18/27 fell or lagged the index | yes | High | 27 / 27 | 2026-10-19 |
 | Avoided high-P/E (>80x) names: 8/18 fell or lagged the index | no | High | 18 / 18 | 2026-10-19 |
 | Avoided loss-making names (no P/E): 14/18 fell or lagged the index | yes | High | 18 / 18 | 2026-10-19 |
 | Avoided semiconductor-theme names: 12/17 fell or lagged the index | yes | High | 17 / 17 | 2026-10-19 |
