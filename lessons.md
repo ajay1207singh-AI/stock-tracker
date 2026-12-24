@@ -205,17 +205,17 @@ Confidence depends on how many calls in the group have matured past 30 days: Ver
 
 Rules switch on or off only when a pattern in at least 5 finished calls holds (or fails) on at least 4 of the last 5 trading days. Recorded verdicts are never rewritten.
 
-- **Confidence check for Avoid calls** (since 2026-12-24): Each Avoid call's confidence moves part of the way toward how often Avoid calls were actually right (never more than 25 points). Evidence: Avoid: 57 right, 30 wrong out of 102 finished calls (hit rate 66%); money result ₹-22,360 if ₹10,000 went on each call.
-- **Confidence check for Buy calls** (since 2026-12-24): Each Buy call's confidence moves part of the way toward how often Buy calls were actually right (never more than 25 points). Evidence: Buy: 5 right, 11 wrong out of 25 finished calls (hit rate 31%); money result ₹3,736 if ₹10,000 went on each call.
-- **Confidence check for Buy on dip calls** (since 2026-12-24): Each Buy on dip call's confidence moves part of the way toward how often Buy on dip calls were actually right (never more than 25 points). Evidence: Buy on dip: 2 right, 3 wrong out of 7 finished calls (hit rate 40%); money result ₹-781 if ₹10,000 went on each call.
-- **Confidence check for Speculative Buy calls** (since 2026-12-24): Each Speculative Buy call's confidence moves part of the way toward how often Speculative Buy calls were actually right (never more than 25 points). Evidence: Speculative Buy: 2 right, 6 wrong out of 9 finished calls (hit rate 25%); money result ₹-3,800 if ₹10,000 went on each call.
-- **Confidence check for Strong Buy calls** (since 2026-12-24): Each Strong Buy call's confidence moves part of the way toward how often Strong Buy calls were actually right (never more than 25 points). Evidence: Strong Buy: 1 right, 4 wrong out of 5 finished calls (hit rate 20%); money result ₹-5,108 if ₹10,000 went on each call.
-- **Stricter rule for Buy on dip** (since 2026-12-24): Buy on dip calls are kept as Buy on dip, but the position size is reduced (size × 0.80). Evidence: Buy on dip: 2 right, 3 wrong out of 7 finished calls; money result ₹-781.
-- **Stricter rule for Speculative Buy** (since 2026-12-24): Speculative Buy calls are kept as Speculative Buy, but the position size is reduced (size × 0.50). Evidence: Speculative Buy: 2 right, 6 wrong out of 9 finished calls; money result ₹-3,800.
-- **Stricter rule for Strong Buy** (since 2026-12-24): Strong Buy calls are shown as Buy going forward (buy in steps, not all at once), and the size is reduced (size × 0.50). Evidence: Strong Buy: 1 right, 4 wrong out of 5 finished calls; money result ₹-5,108.
+- **Confidence check for Avoid calls** (since 2026-12-24): Each Avoid call's confidence moves part of the way toward how often Avoid calls were actually right (never more than 25 points). Evidence: Avoid: 56 right, 30 wrong out of 102 finished calls (hit rate 65%); money result ₹-23,294 if ₹10,000 went on each call.
+- **Confidence check for Buy calls** (since 2026-12-24): Each Buy call's confidence moves part of the way toward how often Buy calls were actually right (never more than 25 points). Evidence: Buy: 5 right, 11 wrong out of 25 finished calls (hit rate 31%); money result ₹3,649 if ₹10,000 went on each call.
+- **Confidence check for Buy on dip calls** (since 2026-12-24): Each Buy on dip call's confidence moves part of the way toward how often Buy on dip calls were actually right (never more than 25 points). Evidence: Buy on dip: 2 right, 3 wrong out of 7 finished calls (hit rate 40%); money result ₹-667 if ₹10,000 went on each call.
+- **Confidence check for Speculative Buy calls** (since 2026-12-24): Each Speculative Buy call's confidence moves part of the way toward how often Speculative Buy calls were actually right (never more than 25 points). Evidence: Speculative Buy: 2 right, 6 wrong out of 9 finished calls (hit rate 25%); money result ₹-3,796 if ₹10,000 went on each call.
+- **Confidence check for Strong Buy calls** (since 2026-12-24): Each Strong Buy call's confidence moves part of the way toward how often Strong Buy calls were actually right (never more than 25 points). Evidence: Strong Buy: 1 right, 4 wrong out of 5 finished calls (hit rate 20%); money result ₹-5,140 if ₹10,000 went on each call.
+- **Stricter rule for Buy on dip** (since 2026-12-24): Buy on dip calls are kept as Buy on dip, but the position size is reduced (size × 0.80). Evidence: Buy on dip: 2 right, 3 wrong out of 7 finished calls; money result ₹-667.
+- **Stricter rule for Speculative Buy** (since 2026-12-24): Speculative Buy calls are kept as Speculative Buy, but the position size is reduced (size × 0.50). Evidence: Speculative Buy: 2 right, 6 wrong out of 9 finished calls; money result ₹-3,796.
+- **Stricter rule for Strong Buy** (since 2026-12-24): Strong Buy calls are shown as Buy going forward (buy in steps, not all at once), and the size is reduced (size × 0.50). Evidence: Strong Buy: 1 right, 4 wrong out of 5 finished calls; money result ₹-5,140.
 - **Extra confirmation for Buys: lowest third by P/E (below 18)** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 3 of 15 finished Buys in this group are beating their index.
-- **Extra confirmation for Buys: lowest third by company size (market cap) (below 5,226 ₹ Cr)** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 4 of 15 finished Buys in this group are beating their index.
-- **Extra confirmation for Buys: middle third by company size (market cap) (5,226–24,465 ₹ Cr)** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 4 of 15 finished Buys in this group are beating their index.
+- **Extra confirmation for Buys: lowest third by company size (market cap) (below 5,244 ₹ Cr)** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 4 of 15 finished Buys in this group are beating their index.
+- **Extra confirmation for Buys: middle third by company size (market cap) (5,244–24,005 ₹ Cr)** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 4 of 15 finished Buys in this group are beating their index.
 - **Extra confirmation for Buys: theme 'AI data centres'** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 0 of 8 finished Buys in this group are beating their index.
 - **Extra confirmation for Buys: theme 'Power T&D / grid'** (since 2026-12-24): A Buy here needs an extra confirmation: Strong Buy becomes Buy and Buy becomes Buy on dip going forward, and the size is halved. Evidence: Only 1 of 6 finished Buys in this group are beating their index.
 - **A high P/E alone is no longer a reason to Avoid** (since 2026-12-24): Avoids whose only real problem is a high P/E (above 80x) are treated as Watchlist going forward. A high P/E can still trim a Buy's size. Evidence: Only 8 of 18 finished high-P/E Avoids fell or lagged their index.
@@ -224,7 +224,7 @@ Rules switch on or off only when a pattern in at least 5 finished calls holds (o
 - **Keep avoiding loss-making names (no P/E)** (since 2026-12-24): These Avoid calls stay Avoid; their confidence is nudged toward this group's real hit rate. Evidence: 14 of 18 finished Avoids of loss-making names (no P/E) fell or lagged their index.
 - **Keep avoiding penny stocks (< ₹100)** (since 2026-12-24): These Avoid calls stay Avoid; their confidence is nudged toward this group's real hit rate. Evidence: 20 of 27 finished Avoids of penny stocks (< ₹100) fell or lagged their index.
 - **Keep avoiding semiconductor-theme names** (since 2026-12-24): These Avoid calls stay Avoid; their confidence is nudged toward this group's real hit rate. Evidence: 12 of 17 finished Avoids of semiconductor-theme names fell or lagged their index.
-- **Don't Avoid a growing, profitable company just for its price** (since 2026-12-24): Avoids of profitable companies whose latest quarter grew strongly, with no hard quality or safety problem, are treated as Watchlist going forward. Evidence: Only 1 of 7 such Avoids fell or lagged; the rest rose, e.g. Shukra Pharmaceuticals (+54.2%), Cupid (+20.8%), Aeroflex Industries (+17.7%).
+- **Don't Avoid a growing, profitable company just for its price** (since 2026-12-24): Avoids of profitable companies whose latest quarter grew strongly, with no hard quality or safety problem, are treated as Watchlist going forward. Evidence: Only 1 of 7 such Avoids fell or lagged; the rest rose, e.g. Shukra Pharmaceuticals (+52.7%), Cupid (+20.5%), Aeroflex Industries (+17.7%).
 
 ### Rule log (dated)
 
@@ -691,3 +691,151 @@ Rules switch on or off only when a pattern in at least 5 finished calls holds (o
   - Vishal Mega Mart: recorded Avoid; confidence 62.0 → 66; size 0.0 → 0.0
   - Voltas: recorded Avoid; confidence 71.0 → 68; size 0.0 → 0.0
   - Zuari Agro Chemicals: recorded Avoid; confidence 88.0 → 75; size 0.0 → 0.0
+- 2026-12-24: 147 calls adjusted, 34 with a different action going forward.
+  - Birlasoft: recorded Strong Buy, going forward Buy on dip; confidence 74.0 → 49; size 3.0 → 1.0
+  - Cemindia Projects: recorded Strong Buy, going forward Buy; confidence 80.0 → 60; size 3.0 → 1.5
+  - Deep Industries: recorded Strong Buy, going forward Buy on dip; confidence 92.0 → 67; size 2.0 → 0.5
+  - Dynamic Cables: recorded Strong Buy, going forward Buy on dip; confidence 82.0 → 57; size 2.0 → 0.5
+  - Newgen Software Technologies: recorded Strong Buy, going forward Buy on dip; confidence 71.0 → 46; size 3.0 → 1.0
+  - Angel One: recorded Buy; confidence 74.0 → 49; size 3.0 → 3.0
+  - Aries Agro: recorded Buy, going forward Buy on dip; confidence 72.0 → 47; size 2.0 → 1.0
+  - Bajaj Finance: recorded Buy; confidence 77.0 → 52; size 3.0 → 3.0
+  - Billionbrains Garage Ventures (Groww): recorded Buy; confidence 80.0 → 55; size 3.0 → 3.0
+  - Birla Cable: recorded Buy, going forward Buy on dip; confidence 60.0 → 37; size 2.0 → 1.0
+  - Capri Global Capital: recorded Buy; confidence 84.0 → 59; size 3.0 → 3.0
+  - Deepak Nitrite: recorded Buy, going forward Buy on dip; confidence 60.0 → 41; size 2.5 → 1.0
+  - Diffusion Engineers: recorded Buy, going forward Buy on dip; confidence 83.0 → 58; size 2.0 → 1.0
+  - ESDS Software Solution: recorded Buy, going forward Buy on dip; confidence 67.0 → 42; size 1.0 → 0.5
+  - Finolex Cables: recorded Buy, going forward Buy on dip; confidence 79.0 → 54; size 2.5 → 1.0
+  - HCL Technologies: recorded Buy; confidence 73.0 → 48; size 3.0 → 3.0
+  - HFCL: recorded Buy, going forward Buy on dip; confidence 63.0 → 38; size 1.0 → 0.5
+  - Himadri Speciality Chemical: recorded Buy; confidence 68.0 → 46; size 3.0 → 3.0
+  - Hitachi Energy India: recorded Buy, going forward Buy on dip; confidence 68.0 → 45; size 1.0 → 0.5
+  - Indian Renewable Energy Development Agency (IREDA): recorded Buy, going forward Buy on dip; confidence 70.0 → 45; size 3.0 → 1.5
+  - KEI Industries: recorded Buy, going forward Buy on dip; confidence 64.0 → 43; size 3.0 → 1.5
+  - MTAR Technologies: recorded Buy, going forward Buy on dip; confidence 67.0 → 44; size 1.0 → 0.5
+  - NCL Industries: recorded Buy, going forward Buy on dip; confidence 60.0 → 40; size 2.0 → 1.0
+  - Netweb Technologies India: recorded Buy, going forward Buy on dip; confidence 65.0 → 40; size 2.0 → 1.0
+  - Onward Technologies: recorded Buy, going forward Buy on dip; confidence 91.0 → 66; size 2.0 → 1.0
+  - Paradeep Phosphates: recorded Buy, going forward Buy on dip; confidence 63.0 → 41; size 2.5 → 1.0
+  - Privi Speciality Chemicals: recorded Buy, going forward Buy on dip; confidence 73.0 → 48; size 2.5 → 1.0
+  - SRF: recorded Buy; confidence 68.0 → 46; size 3.0 → 3.0
+  - Saksoft: recorded Buy, going forward Buy on dip; confidence 79.0 → 54; size 2.0 → 1.0
+  - Universal Cables: recorded Buy, going forward Buy on dip; confidence 55.0 → 38; size 2.0 → 1.0
+  - Acutaas Chemicals (ex-Ami Organics): recorded Buy on dip; confidence 55.0 → 49; size 1.5 → 1.0
+  - Aegis Logistics: recorded Buy on dip; confidence 57.0 → 50; size 2.0 → 1.5
+  - BCL Industries: recorded Buy on dip; confidence 59.0 → 42; size 1.5 → 0.5
+  - Gandhar Oil Refinery (India): recorded Buy on dip; confidence 73.0 → 49; size 1.5 → 0.5
+  - Permanent Magnets: recorded Buy on dip; confidence 66.0 → 49; size 1.5 → 0.5
+  - Silver Touch Technologies: recorded Buy on dip; confidence 91.0 → 66; size 1.5 → 0.5
+  - Thangamayil Jewellery: recorded Buy on dip; confidence 90.0 → 65; size 2.0 → 1.0
+  - AXISCADES Technologies: recorded Speculative Buy; confidence 55.0 → 39; size 1.0 → 0.5
+  - Aarti Industries: recorded Speculative Buy; confidence 55.0 → 39; size 1.0 → 0.5
+  - KEC International: recorded Speculative Buy; confidence 60.0 → 42; size 1.0 → 0.5
+  - KRN Heat Exchanger & Refrigeration: recorded Speculative Buy; confidence 55.0 → 36; size 1.0 → 0.5
+  - Kirloskar Oil Engines: recorded Speculative Buy; confidence 56.0 → 37; size 1.0 → 0.5
+  - Krishana Phoschem: recorded Speculative Buy; confidence 60.0 → 42; size 1.0 → 0.5
+  - Sterlite Technologies: recorded Speculative Buy; confidence 60.0 → 38; size 1.0 → 0.5
+  - Tatva Chintan Pharma Chem: recorded Speculative Buy; confidence 50.0 → 37; size 1.0 → 0.5
+  - Valiant Communications: recorded Speculative Buy; confidence 60.0 → 42; size 1.0 → 0.5
+  - ASM Technologies: recorded Avoid, going forward Watchlist; confidence 64.0 → 66; size 0.0 → 0.0
+  - ATVO Enterprises (ex-Vandana Knitwear): recorded Avoid; confidence 85.0 → 75; size 0.0 → 0.0
+  - Adani Enterprises: recorded Avoid; confidence 89.0 → 80; size 0.0 → 0.0
+  - Advance Multitech: recorded Avoid; confidence 69.0 → 67; size 0.0 → 0.0
+  - Advance Petrochemicals: recorded Avoid; confidence 80.0 → 72; size 0.0 → 0.0
+  - Aegis Vopak Terminals: recorded Avoid; confidence 55.0 → 62; size 0.0 → 0.0
+  - Aeroflex Industries: recorded Avoid, going forward Watchlist; confidence 62.0 → 64; size 0.0 → 0.0
+  - Affordable Robotic & Automation: recorded Avoid; confidence 78.0 → 71; size 0.0 → 0.0
+  - Aksh Optifibre: recorded Avoid; confidence 92.0 → 79; size 0.0 → 0.0
+  - Anand Rathi Wealth: recorded Avoid, going forward Watchlist; confidence 62.0 → 64; size 0.0 → 0.0
+  - Apollo Finvest (India): recorded Avoid; confidence 85.0 → 74; size 0.0 → 0.0
+  - Astra Microwave Products: recorded Avoid; confidence 63.0 → 65; size 0.0 → 0.0
+  - Ather Energy: recorded Avoid; confidence 70.0 → 69; size 0.0 → 0.0
+  - Azad Engineering: recorded Avoid; confidence 51.0 → 61; size 0.0 → 0.0
+  - Basant Agro Tech (India): recorded Avoid; confidence 87.0 → 76; size 0.0 → 0.0
+  - Bharat Agri Fert & Realty: recorded Avoid; confidence 89.0 → 79; size 0.0 → 0.0
+  - Brahmaputra Infrastructure: recorded Avoid; confidence 67.0 → 66; size 0.0 → 0.0
+  - Brooks Laboratories: recorded Avoid; confidence 44.0 → 59; size 0.0 → 0.0
+  - CFF Fluid Control: recorded Avoid; confidence 43.0 → 57; size 0.0 → 0.0
+  - CG Power & Industrial Solutions: recorded Avoid, going forward Watchlist; confidence 85.0 → 78; size 0.0 → 0.0
+  - Choice International: recorded Avoid; confidence 62.0 → 64; size 0.0 → 0.0
+  - Comfort Intech: recorded Avoid; confidence 92.0 → 79; size 0.0 → 0.0
+  - Control Print: recorded Avoid; confidence 77.0 → 70; size 0.0 → 0.0
+  - Coromandel International: recorded Avoid; confidence 58.0 → 62; size 0.0 → 0.0
+  - Cosmic CRF: recorded Avoid; confidence 42.0 → 56; size 0.0 → 0.0
+  - Cummins India: recorded Avoid; confidence 68.0 → 70; size 0.0 → 0.0
+  - Cupid: recorded Avoid, going forward Watchlist; confidence 47.0 → 58; size 0.0 → 0.0
+  - Cyient: recorded Avoid; confidence 78.0 → 71; size 0.0 → 0.0
+  - Cyient DLM: recorded Avoid; confidence 53.0 → 62; size 0.0 → 0.0
+  - Dolphin Medical Services: recorded Avoid; confidence 85.0 → 76; size 0.0 → 0.0
+  - Electrosteel Castings: recorded Avoid; confidence 88.0 → 76; size 0.0 → 0.0
+  - Entero Healthcare Solutions: recorded Avoid; confidence 47.0 → 58; size 0.0 → 0.0
+  - Fertilisers and Chemicals Travancore: recorded Avoid; confidence 91.0 → 79; size 0.0 → 0.0
+  - Flex Foods: recorded Avoid; confidence 83.0 → 75; size 0.0 → 0.0
+  - Godrej Industries: recorded Avoid; confidence 71.0 → 68; size 0.0 → 0.0
+  - Gujarat Fluorochemicals: recorded Avoid, going forward Watchlist; confidence 70.0 → 68; size 0.0 → 0.0
+  - Gujarat State Fertilizers & Chemicals: recorded Avoid; confidence 83.0 → 72; size 0.0 → 0.0
+  - Info Edge (India): recorded Avoid; confidence 45.0 → 58; size 0.0 → 0.0
+  - Inox Wind: recorded Avoid; confidence 72.0 → 70; size 0.0 → 0.0
+  - Ion Exchange (India): recorded Avoid; confidence 87.0 → 77; size 0.0 → 0.0
+  - JSW Steel: recorded Avoid; confidence 58.0 → 66; size 0.0 → 0.0
+  - Jolly Plastic Industries: recorded Avoid; confidence 91.0 → 79; size 0.0 → 0.0
+  - K.P. Energy: recorded Avoid; confidence 79.0 → 71; size 0.0 → 0.0
+  - KPI Green Energy: recorded Avoid; confidence 69.0 → 67; size 0.0 → 0.0
+  - Kavveri Defence & Wireless: recorded Avoid; confidence 92.0 → 79; size 0.0 → 0.0
+  - Kaynes Technology India: recorded Avoid; confidence 57.0 → 63; size 0.0 → 0.0
+  - Khaitan Chemicals & Fertilizers: recorded Avoid; confidence 53.0 → 63; size 0.0 → 0.0
+  - La Opala RG: recorded Avoid; confidence 75.0 → 70; size 0.0 → 0.0
+  - Lagnam Spintex: recorded Avoid; confidence 81.0 → 73; size 0.0 → 0.0
+  - Linde India: recorded Avoid, going forward Watchlist; confidence 85.0 → 74; size 0.0 → 0.0
+  - Madhya Bharat Agro Products: recorded Avoid; confidence 56.0 → 61; size 0.0 → 0.0
+  - Madras Fertilizers: recorded Avoid; confidence 81.0 → 74; size 0.0 → 0.0
+  - MosChip Technologies: recorded Avoid; confidence 61.0 → 67; size 0.0 → 0.0
+  - Motilal Oswal Financial Services: recorded Avoid; confidence 64.0 → 65; size 0.0 → 0.0
+  - NCC: recorded Avoid; confidence 55.0 → 62; size 0.0 → 0.0
+  - Narayana Hrudayalaya: recorded Avoid; confidence 75.0 → 70; size 0.0 → 0.0
+  - National Fertilizers: recorded Avoid, going forward Watchlist; confidence 55.0 → 63; size 0.0 → 0.0
+  - Natural Capsules: recorded Avoid; confidence 91.0 → 78; size 0.0 → 0.0
+  - Navin Fluorine International: recorded Avoid; confidence 62.0 → 65; size 0.0 → 0.0
+  - Ola Electric Mobility: recorded Avoid; confidence 90.0 → 78; size 0.0 → 0.0
+  - Orient Cables (India): recorded Avoid; confidence 79.0 → 71; size 0.0 → 0.0
+  - PBM Polytex: recorded Avoid; confidence 67.0 → 68; size 0.0 → 0.0
+  - PG Foils: recorded Avoid; confidence 86.0 → 74; size 0.0 → 0.0
+  - PNC Infratech: recorded Avoid; confidence 90.0 → 75; size 0.0 → 0.0
+  - PTC Industries: recorded Avoid; confidence 71.0 → 68; size 0.0 → 0.0
+  - Polymatech Electronics: recorded Avoid; confidence 60.0 → 64; size 0.0 → 0.0
+  - Praj Industries: recorded Avoid; confidence 74.0 → 70; size 0.0 → 0.0
+  - Prakash Industries: recorded Avoid; confidence 75.0 → 70; size 0.0 → 0.0
+  - Prime Cable Industries: recorded Avoid; confidence 44.0 → 57; size 0.0 → 0.0
+  - RIR Power Electronics: recorded Avoid; confidence 90.0 → 76; size 0.0 → 0.0
+  - RRP Semiconductor: recorded Avoid; confidence 92.0 → 79; size 0.0 → 0.0
+  - Rama Phosphates: recorded Avoid; confidence 58.0 → 65; size 0.0 → 0.0
+  - Ramkrishna Forgings: recorded Avoid; confidence 67.0 → 66; size 0.0 → 0.0
+  - Rashtriya Chemicals & Fertilizers: recorded Avoid; confidence 56.0 → 64; size 0.0 → 0.0
+  - Rekvina Labs: recorded Avoid; confidence 84.0 → 76; size 0.0 → 0.0
+  - SPEL Semiconductor: recorded Avoid; confidence 86.0 → 77; size 0.0 → 0.0
+  - Sahasra Electronic Solutions: recorded Avoid; confidence 83.0 → 73; size 0.0 → 0.0
+  - Sakuma Exports: recorded Avoid; confidence 86.0 → 75; size 0.0 → 0.0
+  - Samrat Pharmachem: recorded Avoid; confidence 83.0 → 75; size 0.0 → 0.0
+  - Sancode Technologies: recorded Avoid; confidence 68.0 → 66; size 0.0 → 0.0
+  - Sejal Glass: recorded Avoid; confidence 75.0 → 72; size 0.0 → 0.0
+  - Shakti Pumps (India): recorded Avoid; confidence 50.0 → 60; size 0.0 → 0.0
+  - Shree Pushkar Chemicals & Fertilisers: recorded Avoid; confidence 64.0 → 65; size 0.0 → 0.0
+  - Shukra Pharmaceuticals: recorded Avoid, going forward Watchlist; confidence 62.0 → 66; size 0.0 → 0.0
+  - Simran Farms: recorded Avoid; confidence 63.0 → 65; size 0.0 → 0.0
+  - Solar Industries India: recorded Avoid, going forward Watchlist; confidence 62.0 → 68; size 0.0 → 0.0
+  - Southern Petrochemical Industries Corporation (SPIC): recorded Avoid; confidence 80.0 → 73; size 0.0 → 0.0
+  - Swan Corp: recorded Avoid; confidence 89.0 → 75; size 0.0 → 0.0
+  - Syrma SGS Technology: recorded Avoid, going forward Watchlist; confidence 62.0 → 65; size 0.0 → 0.0
+  - Tata Communications: recorded Avoid; confidence 51.0 → 60; size 0.0 → 0.0
+  - Tata Elxsi: recorded Avoid; confidence 77.0 → 71; size 0.0 → 0.0
+  - Tata Investment Corporation: recorded Avoid; confidence 75.0 → 70; size 0.0 → 0.0
+  - Tata Technologies: recorded Avoid; confidence 51.0 → 60; size 0.0 → 0.0
+  - Titan Securities: recorded Avoid; confidence 84.0 → 75; size 0.0 → 0.0
+  - Transformers & Rectifiers (India): recorded Avoid; confidence 47.0 → 58; size 0.0 → 0.0
+  - Uday Jewellery Industries: recorded Avoid; confidence 45.0 → 58; size 0.0 → 0.0
+  - Utssav CZ Gold Jewels: recorded Avoid; confidence 60.0 → 64; size 0.0 → 0.0
+  - Vippy Spinpro: recorded Avoid; confidence 78.0 → 70; size 0.0 → 0.0
+  - Vishal Mega Mart: recorded Avoid; confidence 62.0 → 66; size 0.0 → 0.0
+  - Voltas: recorded Avoid; confidence 71.0 → 68; size 0.0 → 0.0
+  - Zuari Agro Chemicals: recorded Avoid; confidence 88.0 → 74; size 0.0 → 0.0
